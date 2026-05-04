@@ -38,4 +38,23 @@ yarn-error.*
 
 # generated native folders
 /ios
-/android
+
+# Android — keep the project in git; ignore caches so APKs under outputs can be committed
+/android/.gradle
+/android/local.properties
+/android/.idea
+/android/*.iml
+/android/build
+/android/app/.cxx
+/android/app/build/*
+!/android/app/build/outputs/
+/android/app/build/outputs/*
+!/android/app/build/outputs/apk/
+
+# GitHub max file size 100MB — keep locally; upload APK via Releases / Drive link
+/android/app/release/
+/docs/apk/*.apk
+
+# Raw screen recordings often exceed 100MB; keep a compressed copy or host externally
+/docs/video/*.webm
+config.bat
